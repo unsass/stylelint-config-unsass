@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.0](https://github.com/unsass/stylelint-config-unsass/compare/v2.5.0...v3.0.0) (2026-12-20)
+
+### ⚠ BREAKING CHANGES
+
+* requires stylelint ^18.1.0 as a peer dependency. The
+  complete Front Factory code style reports errors on stylesheets that
+  passed before: run `stylelint --fix` once. Overrides of @stylistic/
+  rules must use the @stylistic/scss/ prefix.
+
+### docs
+
+* document the migration from 2.4 to 3.0 ([abd9dde](https://github.com/unsass/stylelint-config-unsass/commit/abd9ddece3dab808f5e0393d4565a9477ec916af))
+
 ## [2.5.0](https://github.com/unsass/stylelint-config-unsass/compare/v2.4.0...v2.5.0) (2026-12-20)
 
 ### ⚠ BREAKING CHANGES

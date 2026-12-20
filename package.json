@@ -4,8 +4,12 @@
     "description": "StyleLint shareable config for the Sass style guide.",
     "type": "module",
     "scripts": {
+        "lint": "eslint --fix . && stylelint --fix \"**/*.{css,scss}\"",
+        "lint:check": "eslint . && stylelint \"**/*.{css,scss}\"",
         "prepare": "husky",
-        "release": "semantic-release"
+        "release": "semantic-release",
+        "test": "node --test test/*.test.js",
+        "test:update": "node test/update-fixtures.js"
     },
     "engines": {
         "node": "^22.22.2 || ^24.15.0 || >=26.0.0"

@@ -1,0 +1,38 @@
+:root {
+    --color-primary: #fff;
+    --spacing: 8px;
+}
+
+@media (width >= 768px) {
+    .card {
+        display: grid;
+        gap: var(--spacing);
+    }
+}
+
+.card {
+    color: rgb(0 0 0 / 0.5);
+    margin: 0;
+    font-size: 1.5rem;
+    background: url("card.png");
+}
+
+.card:hover,
+.card:focus-visible {
+    opacity: 0.5;
+}
+
+.card > .title::before {
+    content: "→";
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

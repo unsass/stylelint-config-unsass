@@ -1,0 +1,6 @@
+:root{--color-primary:#FFFFFF;--spacing:8px}
+@media (min-width:768px){.card{display:grid;gap:var(--spacing)}}
+.card{color:rgba(0,0,0,0.5);margin:0px 0px 0px 0px;font-size:1.5rem;background:url(card.png)}
+.card:hover,.card:focus-visible{opacity:50%}
+.card > .title::before{content:'→';font-family:'Helvetica Neue',Arial,sans-serif}
+@keyframes fade{from{opacity:0}to{opacity:1}}

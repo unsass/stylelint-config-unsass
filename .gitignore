@@ -7,3 +7,6 @@
 /.idea
 /node_modules
 /packages/*/node_modules
+
+## Tests
+junit.xml

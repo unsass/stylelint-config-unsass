@@ -1,7 +1,4 @@
 export default {
-    plugins: [
-        '@stylistic/stylelint-plugin'
-    ],
     extends: [
         '@front-factory/stylelint-config'
     ],
@@ -19,7 +16,7 @@ export default {
         'function-url-quotes': [
             'always',
             {
-                'except': [
+                except: [
                     'empty'
                 ]
             }
@@ -27,23 +24,12 @@ export default {
         'max-nesting-depth': [
             3,
             {
-                'ignoreAtRules': [
+                ignoreAtRules: [
                     'media',
                     'include'
                 ]
             }
         ],
-        '@stylistic/at-rule-name-space-after': 'always',
-        '@stylistic/at-rule-semicolon-space-before': 'never',
-        '@stylistic/block-closing-brace-newline-after': [
-            'always',
-            {
-                'ignoreAtRules': [
-                    'if',
-                    'else'
-                ]
-            }
-        ],
-        '@stylistic/function-parentheses-newline-inside': 'never-multi-line'
+        '@stylistic/scss/function-parentheses-newline-inside': 'never-multi-line'
     }
 };

@@ -1,7 +1,7 @@
 {
     "name": "stylelint-config-unsass",
     "version": "2.4.0",
-    "description": "StyleLint shareable config for the Sass style guide.",
+    "description": "Stylelint config for the unsass Sass style guide: the Front Factory config with stricter Sass rules.",
     "type": "module",
     "scripts": {
         "lint": "eslint --fix . && stylelint --fix \"**/*.{css,scss}\"",
@@ -14,8 +14,9 @@
     "engines": {
         "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
     },
-    "main": "index.js",
-    "exports": "./index.js",
+    "exports": {
+        ".": "./index.js"
+    },
     "devDependencies": {
         "@commitlint/cli": "^21.3.0",
         "@commitlint/config-conventional": "^21.3.0",
@@ -39,9 +40,11 @@
         "index.js"
     ],
     "keywords": [
-        "sass",
         "stylelint",
         "stylelint-config",
+        "sass",
+        "scss",
+        "css",
         "unsass",
         "front-end"
     ],

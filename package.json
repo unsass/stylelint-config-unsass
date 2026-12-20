@@ -1,6 +1,6 @@
 {
     "name": "stylelint-config-unsass",
-    "version": "2.4.0",
+    "version": "2.5.0",
     "description": "Stylelint config for the unsass Sass style guide: the Front Factory config with stricter Sass rules.",
     "type": "module",
     "scripts": {

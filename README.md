@@ -112,6 +112,9 @@ export default {
 
 ## Migrating From v2
 
+> [!WARNING]
+> 2.5.0 already contains these breaking changes, released as a minor version by mistake. On Stylelint 17, stay on `~2.4.0`; on Stylelint 18, use `^3.0.0`.
+
 - Stylelint 18 is required.
 - The complete Front Factory code style reports errors on stylesheets that passed before: run `stylelint --fix` once.
 - Overrides of `@stylistic/` rules use the `@stylistic/scss/` prefix.

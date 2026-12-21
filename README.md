@@ -65,8 +65,8 @@ $sizes:(small:4px,large:16px);
 ```scss
 // After
 $sizes: (
-    small:4px,
-    large:16px
+    small: 4px,
+    large: 16px
 );
 
 .card {

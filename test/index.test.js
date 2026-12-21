@@ -71,3 +71,19 @@ test('keeps multi-line function arguments next to the parentheses', async () => 
         '@stylistic/scss/function-parentheses-newline-inside'
     ]);
 });
+
+test('allows `_` and `-` for private functions and mixins', async () => {
+    for (const name of [
+        'baseline',
+        '-baseline',
+        '_baseline',
+        '_starts-with-digit'
+    ]) {
+        assert.deepEqual(await rules(`@function ${name}() {\n    @return 1;\n}\n\n@mixin ${name} {\n    color: red;\n}\n`), [], name);
+    }
+
+    assert.deepEqual(await rules('@function __baseline() {\n    @return 1;\n}\n\n@mixin Baseline {\n    color: red;\n}\n'), [
+        'scss/at-function-pattern',
+        'scss/at-mixin-pattern'
+    ]);
+});

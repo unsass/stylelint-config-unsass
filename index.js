@@ -30,6 +30,19 @@ export default {
                 ]
             }
         ],
-        '@stylistic/scss/function-parentheses-newline-inside': 'never-multi-line'
+        '@stylistic/scss/function-parentheses-newline-inside': 'never-multi-line',
+        // Kebab-case, with `_` or `-` for the private members of a module.
+        'scss/at-function-pattern': [
+            '^([-_]?[a-z][a-z0-9]*)(-[a-z0-9]+)*$',
+            {
+                message: name => `Expected function name "${name}" to be kebab-case`
+            }
+        ],
+        'scss/at-mixin-pattern': [
+            '^([-_]?[a-z][a-z0-9]*)(-[a-z0-9]+)*$',
+            {
+                message: name => `Expected mixin name "${name}" to be kebab-case`
+            }
+        ]
     }
 };

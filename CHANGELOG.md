@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.1.0](https://github.com/unsass/stylelint-config-unsass/compare/v3.0.0...v3.1.0) (2026-12-21)
+
+### Features
+
+* allow the private prefix _ in function and mixin names ([e14cff8](https://github.com/unsass/stylelint-config-unsass/commit/e14cff8ccfafe04114942bd17833b2803e3d9dac))
+
+### Dependencies
+
+* **deps:** upgrade @front-factory/stylelint-config to 3.1.0 ([248ebed](https://github.com/unsass/stylelint-config-unsass/commit/248ebed58072f844b43ebc9f4a4703568e766464))
+
 ## [3.0.0](https://github.com/unsass/stylelint-config-unsass/compare/v2.5.0...v3.0.0) (2026-12-20)
 
 ### ⚠ BREAKING CHANGES

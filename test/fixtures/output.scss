@@ -2,9 +2,10 @@
 @use "sass:math";
 
 $breakpoint: 768px;
+
 $colors: (
-    primary:#fff,
-    secondary:#333
+    primary: #fff,
+    secondary: #333
 );
 
 @function rem($px) {
